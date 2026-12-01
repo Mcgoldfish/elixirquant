@@ -38,8 +38,8 @@ export function annualizedReturn(totalReturn,rows){
  return (1+totalReturn)**(1/years)-1;
 }
 export const strategies = {
-  sma: {name:'Price vs moving average',educational:true,rule:'Hold when the previous close is above one simple moving average; otherwise hold cash.'},
-  momentum: {name:'Positive momentum',educational:true,rule:'Hold when the previous close is above its price one lookback ago; otherwise hold cash.'},
+  sma: {name:'Price vs moving average',educational:true,published:'2026-10-19',rule:'Hold when the previous close is above one simple moving average; otherwise hold cash.'},
+  momentum: {name:'Positive momentum',educational:true,published:'2026-10-19',rule:'Hold when the previous close is above its price one lookback ago; otherwise hold cash.'},
   trend: {name: 'Trend continuation', rule: 'Hold when the fast average exceeds the slow average and price is above its fast average; otherwise hold cash.'},
   crossover: {name: 'Moving-average crossover', rule: 'Hold when the fast average exceeds the slow average; otherwise hold cash.'},
   breakout: {name: 'Price breakout', rule: 'Enter above the previous slow-period high; exit below the previous fast-period low.'},
